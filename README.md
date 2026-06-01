@@ -192,7 +192,7 @@ npm run dev
 The backend Docker image is available on Docker Hub:
 
 ```bash
-docker pull shrivastavabhishek2004/inventory-backend:latest
+docker pull iamabhi021/inventory-backend:latest
 ```
 
 ## 📦 Deployment
