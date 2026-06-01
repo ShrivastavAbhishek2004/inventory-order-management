@@ -1,0 +1,237 @@
+/* ===== Order Row ===== */
+.order-row {
+  transition: background var(--transition-fast);
+}
+
+.order-row:hover {
+  background: rgba(99, 102, 241, 0.04) !important;
+}
+
+.order-row-expanded {
+  background: rgba(99, 102, 241, 0.06) !important;
+}
+
+/* ===== Order Detail Panel ===== */
+.order-detail-row td {
+  padding: 0 !important;
+  border-bottom: 1px solid var(--border-primary) !important;
+}
+
+.order-detail-panel {
+  padding: 20px 24px;
+  background: rgba(255, 255, 255, 0.02);
+  animation: fadeIn 0.3s ease-out;
+}
+
+.order-detail-loading {
+  padding: 24px 0;
+}
+
+.order-detail-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-detail-info {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.order-detail-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.order-detail-info-label {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.order-detail-info-value {
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.order-detail-items-table {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.order-detail-items-table .data-table th {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.order-detail-total {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.order-detail-total-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-white);
+}
+
+/* ===== Create Order Form ===== */
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-form-section {
+  padding: 24px;
+}
+
+.order-form-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-white);
+  margin-bottom: 16px;
+}
+
+.order-items-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.order-items-header .order-form-section-title {
+  margin-bottom: 0;
+}
+
+.order-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.order-item-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto auto auto;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-md);
+}
+
+.order-item-product {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.order-item-qty {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.order-item-stock {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  min-width: 80px;
+}
+
+.stock-info {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.stock-info strong {
+  color: var(--accent-amber);
+}
+
+.order-item-subtotal {
+  display: flex;
+  align-items: flex-end;
+  padding-bottom: 10px;
+  min-width: 80px;
+}
+
+.subtotal-value {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+  white-space: nowrap;
+}
+
+.order-item-remove {
+  align-self: flex-end;
+  margin-bottom: 4px;
+}
+
+/* ===== Order Total Card ===== */
+.order-total-card {
+  padding: 20px 24px;
+}
+
+.order-total-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.order-total-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.order-total-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-white);
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.order-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .order-item-row {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .order-item-stock,
+  .order-item-subtotal {
+    padding-bottom: 0;
+    justify-content: flex-start;
+  }
+
+  .order-item-remove {
+    align-self: flex-start;
+  }
+
+  .order-detail-info {
+    flex-direction: column;
+    gap: 14px;
+  }
+}
