@@ -11,11 +11,9 @@ A full-stack, production-ready Inventory & Order Management System for businesse
 
 | Service | URL |
 |---------|-----|
-| **Frontend** | [Deployed on Vercel](#) |
-| **Backend API** | [Deployed on Render](#) |
-| **API Docs** | [Swagger UI](#) |
-
-> *URLs will be updated after deployment*
+| **Frontend** | [https://inventory-frontend.vercel.app](https://inventory-frontend.vercel.app) |
+| **Backend API** | [https://inventory-backend-7f66.onrender.com](https://inventory-backend-7f66.onrender.com) |
+| **API Docs** | [Swagger UI](https://inventory-backend-7f66.onrender.com/docs) |
 
 ## 🛠️ Technology Stack
 
@@ -124,7 +122,7 @@ A full-stack, production-ready Inventory & Order Management System for businesse
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/inventory-order-management.git
+   git clone https://github.com/ShrivastavAbhishek2004/inventory-order-management.git
    cd inventory-order-management
    ```
 
@@ -194,7 +192,7 @@ npm run dev
 The backend Docker image is available on Docker Hub:
 
 ```bash
-docker pull your-username/inventory-backend:latest
+docker pull shrivastavabhishek2004/inventory-backend:latest
 ```
 
 ## 📦 Deployment
