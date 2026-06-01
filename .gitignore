@@ -37,3 +37,4 @@ postgres_data/
 .coverage
 htmlcov/
 .mypy_cache/
+*.db
