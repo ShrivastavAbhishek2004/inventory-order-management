@@ -8,7 +8,10 @@ class Settings(BaseSettings):
 
     @property
     def cors_origins_list(self) -> list[str]:
-        return [origin.strip() for origin in self.CORS_ORIGINS.split(",")]
+        origins = self.CORS_ORIGINS.strip()
+        if origins == "*":
+            return ["*"]
+        return [origin.strip() for origin in origins.split(",")]
 
     model_config = {"env_file": ".env", "env_file_encoding": "utf-8"}
 
