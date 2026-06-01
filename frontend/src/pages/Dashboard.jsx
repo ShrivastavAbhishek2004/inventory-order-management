@@ -65,7 +65,7 @@ export default function Dashboard() {
     {
       icon: '💰',
       label: 'Total Revenue',
-      value: `$${(summary.total_revenue ?? 0).toLocaleString('en-US', {
+      value: `₹${(summary.total_revenue ?? 0).toLocaleString('en-IN', {
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
       })}`,

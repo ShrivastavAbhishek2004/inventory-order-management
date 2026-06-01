@@ -287,7 +287,7 @@ export default function Orders() {
                         <option value="">— Select product —</option>
                         {products.map((p) => (
                           <option key={p.id} value={p.id}>
-                            {p.name} — ${p.price.toFixed(2)}
+                            {p.name} — ₹{p.price.toFixed(2)}
                           </option>
                         ))}
                       </select>
@@ -328,7 +328,7 @@ export default function Orders() {
                     <div className="order-item-subtotal">
                       {selectedProduct && item.quantity && Number(item.quantity) > 0 && (
                         <span className="subtotal-value">
-                          ${(selectedProduct.price * Number(item.quantity)).toFixed(2)}
+                          ₹{(selectedProduct.price * Number(item.quantity)).toFixed(2)}
                         </span>
                       )}
                     </div>
@@ -351,7 +351,7 @@ export default function Orders() {
           <div className="card order-total-card">
             <div className="order-total-row">
               <span className="order-total-label">Total Amount</span>
-              <span className="order-total-value">${calculateTotal().toFixed(2)}</span>
+              <span className="order-total-value">₹{calculateTotal().toFixed(2)}</span>
             </div>
           </div>
 
@@ -426,7 +426,7 @@ export default function Orders() {
                         {order.customer?.name || order.customer_name || `Customer #${order.customer_id}`}
                       </td>
                       <td style={{ fontWeight: 600, color: 'var(--accent-emerald)' }}>
-                        ${(order.total_amount ?? order.total ?? 0).toFixed(2)}
+                        ₹{(order.total_amount ?? order.total ?? 0).toFixed(2)}
                       </td>
                       <td>
                         <span
@@ -509,10 +509,10 @@ export default function Orders() {
                                           </td>
                                           <td>{item.quantity}</td>
                                           <td>
-                                            ${(item.unit_price ?? item.price ?? 0).toFixed(2)}
+                                            ₹{(item.unit_price ?? item.price ?? 0).toFixed(2)}
                                           </td>
                                           <td style={{ fontWeight: 500, color: 'var(--accent-emerald)' }}>
-                                            ${(
+                                            ₹{(
                                               (item.unit_price ?? item.price ?? 0) * item.quantity
                                             ).toFixed(2)}
                                           </td>
@@ -525,7 +525,7 @@ export default function Orders() {
                                 <div className="order-detail-total">
                                   <span>Total:</span>
                                   <span className="order-detail-total-value">
-                                    ${(
+                                    ₹{(
                                       expandedOrderData.total_amount ??
                                       expandedOrderData.total ??
                                       0

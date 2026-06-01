@@ -209,7 +209,7 @@ export default function Products() {
                     <code className="sku-code">{product.sku}</code>
                   </td>
                   <td style={{ fontWeight: 500, color: 'var(--accent-emerald)' }}>
-                    ${product.price.toFixed(2)}
+                    ₹{product.price.toFixed(2)}
                   </td>
                   <td>
                     <span
@@ -281,7 +281,7 @@ export default function Products() {
 
           <div className="form-row">
             <div className="form-group">
-              <label className="form-label">Price ($)</label>
+              <label className="form-label">Price (₹)</label>
               <input
                 type="number"
                 step="0.01"
